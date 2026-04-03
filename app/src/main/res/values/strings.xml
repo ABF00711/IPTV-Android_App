@@ -1,0 +1,112 @@
+<!-- res/values/strings.xml - English -->
+<resources>
+    <string name="app_name">Fenix</string>
+
+    <!-- Home Activity -->
+    <string name="expiry_label_example">Expiry Date</string>
+    <string name="days_remaining_example">30 Days Remaining</string>
+    <string name="featured_title_example">Featured Movie</string>
+    <string name="genre_example">Action, Adventure</string>
+    <string name="duration_example">2h 30m</string>
+    <string name="release_example">2024</string>
+
+    <!-- Navigation -->
+    <string name="movies">Movies</string>
+    <string name="series">TV Shows</string>
+    <string name="live_channels">Live Channels</string>
+    <string name="settings">Settings</string>
+
+    <!-- Settings -->
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_description">Select one of the options</string>
+
+    <!-- User Account -->
+    <string name="user">User</string>
+    <string name="user_account">User Account</string>
+    <string name="user_account_title">USER ACCOUNT</string>
+    <string name="expiration_date">Expiration date</string>
+    <string name="credits_available">Credits available</string>
+    <string name="change_password">Change Password</string>
+    <string name="click_to_change_password">Click to change Password</string>
+    <string name="unlink">Unlink</string>
+    <string name="click_to_unlink">Click to unlink account</string>
+    <string name="back">Back</string>
+    <string name="logout">Log out</string>
+    <string name="logout_description">Sign out and return to the login screen</string>
+    <string name="logout_success">You have been signed out</string>
+
+    <!-- Preference -->
+    <string name="preference">Preference</string>
+    <string name="set_user_preferences">Set user preferences</string>
+    <string name="preference_title">PREFERENCE</string>
+
+    <!-- Parental Control -->
+    <string name="parental_control">Parental control</string>
+    <string name="adult_content_management">Adult Content Management</string>
+    <string name="parental_control_title">PARENTAL CONTROL</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial">Tutorial</string>
+    <string name="show_video_tutorial">Show video tutorial</string>
+
+    <!-- Language -->
+    <string name="language">Language</string>
+    <string name="language_of_application">Language of the application</string>
+    <string name="language_title">LANGUAGE</string>
+    <string name="language_description">Select your preferred language</string>
+    <string name="language_selected">selected</string>
+
+    <!-- Change Password -->
+    <string name="change_password_title">CHANGE PASSWORD</string>
+    <string name="change_password_description">Enter your current and new password</string>
+    <string name="current_password">Current Password</string>
+    <string name="enter_current_password">Enter current password</string>
+    <string name="new_password">New Password</string>
+    <string name="enter_new_password">Enter new password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="reenter_new_password">Re-enter new password</string>
+    <string name="submit">Submit</string>
+    <string name="cancel">Cancel</string>
+    <string name="password_changed_success">Password changed successfully</string>
+
+    <!-- Messages -->
+    <string name="get_user_success">Get User Success</string>
+    <string name="get_user_error">Get User Error: %s</string>
+    <string name="no_movies_available">No movies available</string>
+    <string name="failed_to_load_categories">Failed to load categories</string>
+    <string name="movies_refreshed">Movies refreshed</string>
+    <string name="loading">Loading…</string>
+    <string name="unlink_account_confirm">Unlink account</string>
+
+    <!-- Login -->
+    <string name="login_desc">Enter user data to login</string>
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="login_success">Login Successful</string>
+    <string name="login_failed">Login Failed</string>
+    <string name="change_lang">Cambiar al idioma Espanol</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="confirm">Confirm</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+
+    <string name="subtitle">subtitle</string>
+    <string name="error_fragment_message">error_fragment_message</string>
+    <string name="dismiss_error">dismiss_error</string>
+
+    <string name="unlink_confirmation_title">Confirm Unlink</string>
+    <string name="unlink_confirmation_message">Are you sure you want to unlink your account? This action cannot be undone.</string>
+    <string name="account_unlinked">Account unlinked successfully</string>
+    <string name="password_too_short">New password must be at least 6 characters</string>
+    <string name="passwords_do_not_match">New passwords do not match</string>
+    <string name="enter_current_password_prompt">Please enter your current password</string>
+    <string name="enter_new_password_prompt">Please enter a new password</string>
+    <string name="password_same_as_old">New password must be different from current password</string>
+    <string name="failed_to_change_password">Failed to change password</string>
+    <string name="unknown_error">Unknown error</string>
+</resources>

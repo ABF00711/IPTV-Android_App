@@ -1,0 +1,27 @@
+<resources>
+    <color name="homeBtnFocusedColor">#AA75132d</color>     <!-- blue highlight -->
+    <color name="homeBtnDefaultColor">#66000000</color>
+    <color name="background_gradient_start">#80384b</color>
+    <color name="background_gradient_end">#e24a91</color>
+    <color name="fastlane_background">#100917</color>
+    <color name="search_opaque">#9d495f</color>
+    <color name="selected_background">#e24a91</color>
+    <color name="default_background">#80384b</color>
+    <color name="transparent">#00000000</color>
+    <color name="card_footer_default">#c15168</color>
+    <color name="card_footer_selected">#f26f1f</color>
+    <color name="black_translucent">#000000</color>
+    <color name="black">#000000</color>
+    <color name="white">#ffffff</color>
+    <color name="background_dark">#0D1117</color>
+    <color name="gray_light">#8B949E</color>
+    <color name="yellow">#FBBF24</color>
+    <color name="live_red">#FF0000</color>
+    <color name="card_bg">#1a1a2e</color>
+    <color name="selected_home_trailer">#c27b7bff</color>
+    <color name="unselected_home_trailer">#720e0eff</color>
+    <color name="settings_background_left">#1a2332</color>
+    <color name="settings_background_right">#2d2d2d</color>
+    <color name="settings_item_focused">#4d4d4d</color>
+    <color name="settings_item_normal">@android:color/transparent</color>
+</resources>

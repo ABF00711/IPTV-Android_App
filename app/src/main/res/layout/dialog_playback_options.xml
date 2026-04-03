@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@android:color/darker_gray">
+
+    <RadioGroup
+        android:id="@+id/playbackRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/resumeRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resume"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:checked="true"
+            android:padding="16dp"
+            android:buttonTint="@android:color/holo_blue_light" />
+
+        <RadioButton
+            android:id="@+id/startAgainRadio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start again"
+            android:textColor="@android:color/white"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@android:color/holo_blue_light" />
+
+    </RadioGroup>
+
+    <CheckBox
+        android:id="@+id/dontAskAgainCheckbox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Do not ask again."
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:layout_marginTop="16dp"
+        android:padding="16dp"
+        android:buttonTint="@android:color/holo_blue_light" />
+
+</LinearLayout>

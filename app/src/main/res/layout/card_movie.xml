@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <!-- Poster Image -->
+    <ImageView
+        android:id="@+id/card_image"
+        android:layout_width="185dp"
+        android:layout_height="278dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="@string/subtitle" />
+
+    <!-- Viewed Badge (Top-Left) -->
+    <LinearLayout
+        android:id="@+id/viewed_badge"
+        android:layout_width="40dp"
+        android:layout_height="24dp"
+        android:layout_margin="8dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="4dp"
+        android:background="@drawable/badge_bg"
+        android:layout_gravity="top|start"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@android:drawable/ic_menu_view" />
+    </LinearLayout>
+
+    <!-- Rating Badge (Bottom-Right) -->
+    <LinearLayout
+        android:id="@+id/rating_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="24dp"
+        android:layout_margin="8dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="4dp"
+        android:background="@drawable/badge_bg"
+        android:layout_gravity="bottom|end"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@android:drawable/btn_star_big_on" />
+
+        <TextView
+            android:id="@+id/rating_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:background="@color/card_footer_default"
+            android:textSize="12sp"
+            android:layout_marginStart="4dp" />
+    </LinearLayout>
+
+</FrameLayout>

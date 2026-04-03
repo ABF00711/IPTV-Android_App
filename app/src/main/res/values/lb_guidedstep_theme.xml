@@ -1,0 +1,77 @@
+<!-- res/values/lb_guidedstep_theme.xml -->
+<resources>
+    <!-- Custom theme for GuidedStep Settings -->
+    <style name="Theme.Leanback.GuidedStep.Custom" parent="Theme.Leanback.GuidedStep">
+        <!-- Guidance styling -->
+        <item name="guidedStepTheme">@style/CustomGuidedStepTheme</item>
+        <item name="guidedActionsContainerStyle">@style/CustomGuidedActionsContainerStyle</item>
+        <item name="guidedActionItemContainerStyle">@style/CustomGuidedActionItemContainerStyle</item>
+        <item name="guidedActionItemCheckmarkStyle">@style/CustomGuidedActionItemCheckmarkStyle</item>
+    </style>
+
+    <style name="CustomGuidedStepTheme" parent="Theme.Leanback.GuidedStep">
+        <item name="guidanceBreadcrumbStyle">@style/CustomGuidanceBreadcrumbStyle</item>
+        <item name="guidanceContainerStyle">@style/CustomGuidanceContainerStyle</item>
+        <item name="guidanceDescriptionStyle">@style/CustomGuidanceDescriptionStyle</item>
+        <item name="guidanceIconStyle">@style/CustomGuidanceIconStyle</item>
+        <item name="guidanceTitleStyle">@style/CustomGuidanceTitleStyle</item>
+    </style>
+
+    <!-- Guidance Container -->
+    <style name="CustomGuidanceContainerStyle" parent="Widget.Leanback.GuidanceContainerStyle">
+        <item name="android:background">@color/settings_background_left</item>
+        <item name="android:paddingStart">60dp</item>
+        <item name="android:paddingTop">120dp</item>
+    </style>
+
+    <!-- Guidance Title -->
+    <style name="CustomGuidanceTitleStyle" parent="Widget.Leanback.GuidanceTitleStyle">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">48sp</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+
+    <!-- Guidance Description -->
+    <style name="CustomGuidanceDescriptionStyle" parent="Widget.Leanback.GuidanceDescriptionStyle">
+        <item name="android:textColor">#99FFFFFF</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:paddingTop">16dp</item>
+    </style>
+
+    <!-- Guidance Icon -->
+    <style name="CustomGuidanceIconStyle" parent="Widget.Leanback.GuidanceIconStyle">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:layout_marginBottom">24dp</item>
+        <item name="android:tint">@android:color/white</item>
+    </style>
+
+    <!-- Guidance Breadcrumb -->
+    <style name="CustomGuidanceBreadcrumbStyle" parent="Widget.Leanback.GuidanceBreadcrumbStyle">
+        <item name="android:textColor">#66FFFFFF</item>
+    </style>
+
+    <!-- Actions Container -->
+    <style name="CustomGuidedActionsContainerStyle" parent="Widget.Leanback.GuidedActionsContainerStyle">
+        <item name="android:background">@color/settings_background_right</item>
+        <item name="android:paddingStart">40dp</item>
+        <item name="android:paddingEnd">40dp</item>
+        <item name="android:paddingTop">80dp</item>
+    </style>
+
+    <!-- Action Item Container -->
+    <style name="CustomGuidedActionItemContainerStyle" parent="Widget.Leanback.GuidedActionItemContainerStyle">
+        <item name="android:background">@drawable/guided_action_item_background</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">20dp</item>
+        <item name="android:paddingBottom">20dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <!-- Action Item Checkmark (Radio Button) -->
+    <style name="CustomGuidedActionItemCheckmarkStyle" parent="Widget.Leanback.GuidedActionItemCheckmarkStyle">
+        <item name="android:tint">@android:color/white</item>
+    </style>
+</resources>

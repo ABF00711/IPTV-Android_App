@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/black_translucent">
+
+    <!-- Progress bar -->
+    <ProgressBar
+        android:id="@+id/progress"
+        android:layout_width="match_parent"
+        android:layout_height="4dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        style="?android:progressBarStyleHorizontal" />
+
+    <!-- Time display -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="8dp">
+
+        <TextView
+            android:id="@id/time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="12sp" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/time_full"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@android:color/white"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <!-- Control buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="16dp"
+        android:spacing="32dp">
+
+        <ImageButton
+            android:id="@+id/audioBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="16dp"
+            android:background="?attr/selectableItemBackground"
+            android:contentDescription="Audio"
+            android:src="@android:drawable/ic_lock_silent_mode_off"
+            android:scaleType="centerInside"
+            android:tint="@android:color/white" />
+
+        <ImageButton
+            android:id="@+id/styleBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="16dp"
+            android:background="?attr/selectableItemBackground"
+            android:contentDescription="Style"
+            android:src="@android:drawable/ic_menu_edit"
+            android:scaleType="centerInside"
+            android:tint="@android:color/white" />
+
+        <ImageButton
+            android:id="@+id/subtitleBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="16dp"
+            android:background="?attr/selectableItemBackground"
+            android:contentDescription="Subtitle"
+            android:src="@android:drawable/ic_menu_sort_by_size"
+            android:scaleType="centerInside"
+            android:tint="@android:color/white" />
+
+        <ImageButton
+            android:id="@+id/ccBtn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="?attr/selectableItemBackground"
+            android:contentDescription="CC"
+            android:src="@android:drawable/ic_dialog_info"
+            android:scaleType="centerInside"
+            android:tint="@android:color/white" />
+
+    </LinearLayout>
+
+</LinearLayout>

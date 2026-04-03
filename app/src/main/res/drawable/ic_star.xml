@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Star shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,4l6.18,12.52L44,18.54l-10,9.74l2.36,13.76L24,35.54l-12.36,6.5L14,28.28L4,18.54l13.82,-2.02L24,4z" />
+</vector>

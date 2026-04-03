@@ -1,0 +1,111 @@
+<!-- res/values-es/strings.xml - Spanish -->
+<resources>
+    <string name="app_name">Fenix</string>
+
+    <!-- Home Activity -->
+    <string name="expiry_label_example">Fecha de Vencimiento</string>
+    <string name="days_remaining_example">30 Días Restantes</string>
+    <string name="featured_title_example">Película Destacada</string>
+    <string name="genre_example">Acción, Aventura</string>
+    <string name="duration_example">2h 30m</string>
+    <string name="release_example">2024</string>
+
+    <!-- Navigation -->
+    <string name="movies">Películas</string>
+    <string name="series">Series de TV</string>
+    <string name="live_channels">Canales en Vivo</string>
+    <string name="settings">Configuración</string>
+
+    <!-- Settings -->
+    <string name="settings_title">CONFIGURACIÓN</string>
+    <string name="settings_description">Seleccione una de las opciones</string>
+
+    <!-- User Account -->
+    <string name="user">Usuario</string>
+    <string name="user_account">Cuenta de Usuario</string>
+    <string name="user_account_title">CUENTA DE USUARIO</string>
+    <string name="expiration_date">Fecha de expiración</string>
+    <string name="credits_available">Créditos disponibles</string>
+    <string name="change_password">Cambiar Contraseña</string>
+    <string name="click_to_change_password">Haga clic para cambiar la contraseña</string>
+    <string name="unlink">Desvincular</string>
+    <string name="click_to_unlink">Haga clic para desvincular la cuenta</string>
+    <string name="back">Atrás</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="logout_description">Salir y volver a la pantalla de inicio de sesión</string>
+    <string name="logout_success">Sesión cerrada</string>
+
+    <!-- Preference -->
+    <string name="preference">Preferencia</string>
+    <string name="set_user_preferences">Establecer preferencias de usuario</string>
+    <string name="preference_title">PREFERENCIA</string>
+
+    <!-- Parental Control -->
+    <string name="parental_control">Control parental</string>
+    <string name="adult_content_management">Gestión de Contenido para Adultos</string>
+    <string name="parental_control_title">CONTROL PARENTAL</string>
+
+    <!-- Tutorial -->
+    <string name="tutorial">Tutorial</string>
+    <string name="show_video_tutorial">Mostrar video tutorial</string>
+
+    <!-- Language -->
+    <string name="language">Idioma</string>
+    <string name="language_of_application">Idioma de la aplicación</string>
+    <string name="language_title">IDIOMA</string>
+    <string name="language_description">Seleccione su idioma preferido</string>
+    <string name="language_selected">seleccionado</string>
+
+    <!-- Change Password -->
+    <string name="change_password_title">CAMBIAR CONTRASEÑA</string>
+    <string name="change_password_description">Ingrese su contraseña actual y nueva</string>
+    <string name="current_password">Contraseña Actual</string>
+    <string name="enter_current_password">Ingrese la contraseña actual</string>
+    <string name="new_password">Nueva Contraseña</string>
+    <string name="enter_new_password">Ingrese la nueva contraseña</string>
+    <string name="confirm_password">Confirmar Contraseña</string>
+    <string name="reenter_new_password">Vuelva a ingresar la nueva contraseña</string>
+    <string name="submit">Enviar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="password_changed_success">Contraseña cambiada exitosamente</string>
+
+    <!-- Messages -->
+    <string name="get_user_success">Usuario Obtenido Exitosamente</string>
+    <string name="get_user_error">Error al Obtener Usuario: %s</string>
+    <string name="no_movies_available">No hay películas disponibles</string>
+    <string name="failed_to_load_categories">Error al cargar categorías</string>
+    <string name="movies_refreshed">Películas actualizadas</string>
+    <string name="loading">Cargando…</string>
+    <string name="unlink_account_confirm">Desvincular cuenta</string>
+
+    <!-- Login -->
+    <string name="login_desc">Introduzca los datos de usuario para iniciar sesión</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="username">Nombre de Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login_success">Inicio de Sesión Exitoso</string>
+    <string name="login_failed">Error al Iniciar Sesión</string>
+    <string name="change_lang">Change to English Language</string>
+
+    <!-- Common -->
+    <string name="ok">Aceptar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="confirm">Confirmar</string>
+    <string name="error">Error</string>
+    <string name="success">Éxito</string>
+    <string name="subtitle">Subtítulos</string>
+    <string name="error_fragment_message">Se produjo un error</string>
+    <string name="dismiss_error">Cerrar</string>
+    <!-- Additional strings for API integration -->
+    <string name="unlink_confirmation_title">Confirmar Desvincular</string>
+    <string name="unlink_confirmation_message">¿Está seguro de que desea desvincular su cuenta? Esta acción no se puede deshacer.</string>
+    <string name="account_unlinked">Cuenta desvinculada exitosamente</string>
+    <string name="password_too_short">La nueva contraseña debe tener al menos 6 caracteres</string>
+    <string name="passwords_do_not_match">Las nuevas contraseñas no coinciden</string>
+    <string name="enter_current_password_prompt">Por favor ingrese su contraseña actual</string>
+    <string name="enter_new_password_prompt">Por favor ingrese una nueva contraseña</string>
+    <string name="password_same_as_old">La nueva contraseña debe ser diferente de la actual</string>
+    <string name="failed_to_change_password">Error al cambiar la contraseña</string>
+    <string name="unknown_error">Error desconocido</string>
+</resources>

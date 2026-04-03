@@ -1,0 +1,14 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/search_opaque"/>
+        </shape>
+    </item>
+
+    <!-- Vector icon -->
+    <item
+        android:gravity="center"
+        android:drawable="@drawable/ic_star" />
+</layer-list>

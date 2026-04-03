@@ -1,0 +1,19 @@
+[versions]
+agp = "9.1.0"
+kotlin = "2.2.10"
+# 1.17.x requires compileSdk 36 + AGP 8.9.1+; stay on 1.15.x for AGP 8.7.3 + compileSdk 35
+coreKtx = "1.15.0"
+leanback = "1.2.0"
+glide = "4.11.0"
+filamentAndroid = "1.17.1"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-leanback = { group = "androidx.leanback", name = "leanback", version.ref = "leanback" }
+glide = { group = "com.github.bumptech.glide", name = "glide", version.ref = "glide" }
+filament-android = { group = "com.google.ar.sceneform", name = "filament-android", version.ref = "filamentAndroid" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+

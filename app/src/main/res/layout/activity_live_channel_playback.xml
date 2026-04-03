@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="#0A0F2E">
+
+    <!-- LEFT SIDEBAR -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.55"
+        android:orientation="vertical"
+        android:background="#101A32">
+
+        <!-- Category Header -->
+        <TextView
+            android:id="@+id/categoryTitle"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="ALL"
+            android:textColor="@android:color/white"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:background="#00A8E8"/>
+
+        <!-- Search Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal"
+            android:padding="5dp"
+            android:gravity="center_vertical"
+            android:background="#16203A">
+
+            <EditText
+                android:id="@+id/searchEditText"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:hint="Search channel..."
+                android:textColor="@android:color/white"
+                android:textColorHint="#AAAAAA"
+                android:background="@drawable/ic_settings"
+                android:padding="8dp"
+                android:imeOptions="actionSearch"/>
+
+            <ImageView
+                android:id="@+id/fullscreenButton"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:src="@drawable/ic_list"
+                android:contentDescription="Fullscreen"
+                android:layout_marginStart="5dp"/>
+        </LinearLayout>
+
+        <!-- Previous Channel Button -->
+        <Button
+            android:id="@+id/prevChannelButton"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:text="Previous Channel"
+            android:textColor="@android:color/white"
+            android:background="#00A8E8"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="5dp"/>
+
+        <!-- Channel List -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/channelRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:padding="10dp"
+            android:clipToPadding="false"
+            android:focusable="true"
+            android:focusableInTouchMode="true"/>
+    </LinearLayout>
+
+    <!-- RIGHT PANEL -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="0.45"
+        android:orientation="vertical"
+        android:background="#1A2238">
+
+        <!-- TOP TITLE BAR -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#16203A">
+
+            <TextView
+                android:id="@+id/screenTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_centerVertical="true"
+                android:text="TV Channel"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"/>
+
+            <ImageView
+                android:id="@+id/topLogo"
+                android:layout_width="35dp"
+                android:layout_height="35dp"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="15dp"
+                android:layout_centerVertical="true"
+                android:src="@drawable/logo"/>
+        </RelativeLayout>
+
+        <!-- PREVIEW WINDOW (ExoPlayer) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.35"
+            android:background="#000000"
+            android:layout_margin="10dp">
+
+            <androidx.media3.ui.PlayerView
+                android:id="@+id/playerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:keepScreenOn="true"
+                app:use_controller="true" />
+
+            <ProgressBar
+                android:id="@+id/previewLoading"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:visibility="gone"
+                android:layout_gravity="center"/>
+        </FrameLayout>
+
+        <!-- BROADCAST INFO BAR (Bottom Box) -->
+        <LinearLayout
+            android:id="@+id/broadcastInfo"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="0.65"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:background="#1A2238">
+
+            <!-- Channel Number & Info -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="10dp">
+
+                <ImageView
+                    android:id="@+id/channelLogo"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="@string/app_name"
+                    android:scaleType="centerCrop" />
+
+                <!-- Number Badge -->
+                <TextView
+                    android:id="@+id/channelNumber"
+                    android:layout_width="50dp"
+                    android:layout_height="50dp"
+                    android:gravity="center"
+                    android:text="5"
+                    android:textColor="@android:color/white"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:background="#00A8E8"
+                    android:layout_marginEnd="15dp"
+                    android:backgroundTint="#00A8E8"
+                    android:backgroundTintMode="src_in"/>
+
+                <!-- Channel Name -->
+                <TextView
+                    android:id="@+id/channelInfoTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Pay-Per-View (PPV) Event 5 HD"
+                    android:textColor="@android:color/white"
+                    android:textSize="18sp"
+                    android:layout_marginEnd="10dp"/>
+
+                <!-- Flag Icon -->
+                <ImageView
+                    android:id="@+id/channelFlag"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:src="@drawable/flag_us"
+                    android:scaleType="centerCrop"/>
+            </LinearLayout>
+
+            <!-- Schedule List (RecyclerView or TextViews) -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/scheduleRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:paddingTop="5dp"
+                android:clipToPadding="false"/>
+        </LinearLayout>
+
+        <!-- Loading Progress -->
+        <ProgressBar
+            android:id="@+id/loadingProgress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="visible" />
+    </LinearLayout>
+
+</LinearLayout>

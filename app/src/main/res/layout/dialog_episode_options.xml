@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="600dp"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:background="#CC424242">
+
+    <TextView
+        android:id="@+id/dialog_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Options"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/episode_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Capitulo 8"
+        android:textSize="32sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/episode_rating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rating: ⭐⭐⭐⭐⭐ 8.6"
+        android:textSize="18sp"
+        android:textColor="#CCCCCC"
+        android:layout_marginBottom="32dp"/>
+
+    <TextView
+        android:id="@+id/btn_watch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Watch now"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:background="#555555"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/btn_audio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Audio"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:padding="16dp"
+        android:background="#555555"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/btn_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Subtitle"
+        android:textSize="20sp"
+        android:textColor="#FFFFFF"
+        android:padding="8dp"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/btn_back"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BACK"
+        android:textSize="18sp"
+        android:textColor="#00BCD4"
+        android:padding="8dp"
+        android:layout_gravity="end"
+        android:focusable="true"
+        android:clickable="true"/>
+
+</LinearLayout>

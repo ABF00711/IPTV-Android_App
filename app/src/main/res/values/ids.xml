@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dialog IDs -->
+    <item name="rgSortBy" type="id" />
+    <item name="rbYear" type="id" />
+    <item name="rbTitle" type="id" />
+    <item name="rbJustAdded" type="id" />
+
+    <item name="rgSortOrder" type="id" />
+    <item name="rbAscending" type="id" />
+    <item name="rbDescending" type="id" />
+
+    <!-- Button IDs -->
+    <item name="btnList" type="id" />
+    <item name="btnFavorite" type="id" />
+    <item name="btnBack" type="id" />
+</resources>
